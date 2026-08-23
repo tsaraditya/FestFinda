@@ -86,7 +86,7 @@ The web app is live. The Android app is in testing on the Google Play Store ahea
 
 ## Credits
 
-Built by **Aditya Tsara** for **FestFinda Ltd**.
+Built by **Aditya** for **FestFinda Ltd**.
 
 Concept and direction: **Anna Dawson**, Founder.
 
