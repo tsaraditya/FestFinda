@@ -30,12 +30,12 @@ Every festival listing was verified individually against primary sources rather 
 
 **Platform**
 - Installable as a Progressive Web App on desktop and mobile
-- Works offline — previously viewed festivals and saved favourites stay available with no connection
+- Works offline, previously viewed festivals and saved favourites stay available with no connection
 - Published to the Google Play Store as a Trusted Web Activity, so the website and the app ship from one codebase
 - Localised into 12 languages: English, Español, Italiano, Français, Deutsch, Polski, Cymraeg, Português, Nederlands, Українська, Română, Türkçe
 
 **Privacy**
-- Analytics run behind Google Consent Mode — nothing is tracked before a visitor consents
+- Analytics run behind Google Consent Mode, nothing is tracked before a visitor consents
 - Cookie consent banner across every public page
 - UK GDPR compliant by design rather than retrofitted
 
@@ -59,11 +59,11 @@ No front-end framework. The site is statically generated, which keeps pages fast
 
 ## Architecture notes
 
-The site is **statically generated**. A Python pipeline reads verified festival data and produces a standalone page per festival, plus the A–Z index. That means no server-side rendering at request time and no database query on a page view — pages are served straight from Cloudflare's edge.
+The site is **statically generated**. A Python pipeline reads verified festival data and produces a standalone page per festival, plus the A–Z index. That means no server side rendering at request time and no database query on a page view pages are served straight from Cloudflare's edge.
 
 **Security decisions worth calling out:**
 
-- Admin privileges are checked **server-side** through a Postgres function, never read from browser-editable user metadata. A user cannot grant themselves admin access by editing local storage or a token payload.
+- Admin privileges are checked **server-side** through a Postgres function, never read from browser editable user metadata. A user cannot grant themselves admin access by editing local storage or a token payload.
 - Row Level Security is enabled on user data, so the database enforces access rules independently of the front end.
 - The service worker deliberately bypasses authentication and analytics endpoints, so nothing sensitive is ever written to the offline cache.
 
