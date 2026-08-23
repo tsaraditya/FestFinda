@@ -1,12 +1,12 @@
 FestFinda
 
-A festival discovery platform covering 1,633 festivals across 71 countries — searchable by country, month, genre, price and age limit, available on the web and as an Android app.
+A festival discovery platform covering 1,633 festivals across 71 countries, searchable by country, month, genre, price and age limit, available on the web and as an Android app.
 
 🌐 www.festfinda.com
 
 About
 
-FestFinda was a freelance commission for FestFinda Ltd, founded by Anna Dawson. I worked as the sole developer, taking the product from concept through to release — architecture, data pipeline, front end, authentication, deployment and the Android build.
+FestFinda was a freelance commission for FestFinda Ltd, founded by Anna Dawson. I worked as the sole developer, taking the product from concept through to release architecture, data pipeline, front end, authentication, deployment and the Android build.
 
 Every festival listing was verified individually against primary sources rather than scraped, so cancelled and defunct events don't linger in the results.
 
@@ -35,7 +35,7 @@ Localised into 12 languages: English, Español, Italiano, Français, Deutsch, Po
 
 Privacy
 
-Analytics run behind Google Consent Mode — nothing is tracked before a visitor consents
+Analytics run behind Google Consent Mode, nothing is tracked before a visitor consents
 Cookie consent banner across every public page
 UK GDPR compliant by design rather than retrofitted
 Built with
